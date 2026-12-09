@@ -1,17 +1,6 @@
 {
     "daily_usage": [
         {
-            "date": "2026-11-09",
-            "requests": 578,
-            "input_tokens": 2753563,
-            "output_tokens": 277343,
-            "cache_read_tokens": 84628352,
-            "cache_write_tokens": 0,
-            "total_tokens": 87659258,
-            "cost": 11.14559072,
-            "actual_cost": 11.14559072
-        },
-        {
             "date": "2026-11-10",
             "requests": 638,
             "input_tokens": 3132696,
@@ -329,6 +318,17 @@
             "total_tokens": 16974437,
             "cost": 6.23654188,
             "actual_cost": 6.23654188
+        },
+        {
+            "date": "2026-12-09",
+            "requests": 8,
+            "input_tokens": 21662,
+            "output_tokens": 2216,
+            "cache_read_tokens": 240640,
+            "cache_write_tokens": 0,
+            "total_tokens": 264518,
+            "cost": 0.29511,
+            "actual_cost": 0.29511
         }
     ],
     "isValid": true,
@@ -336,15 +336,15 @@
     "model_stats": [
         {
             "model": "gpt-6.1-sol",
-            "requests": 7933,
-            "input_tokens": 58626395,
-            "output_tokens": 6163992,
+            "requests": 7767,
+            "input_tokens": 57587455,
+            "output_tokens": 6034347,
             "cache_creation_tokens": 0,
-            "cache_read_tokens": 1083623296,
-            "total_tokens": 1148413683,
-            "cost": 288.0850396,
-            "actual_cost": 288.0850396,
-            "account_cost": 288.0850396
+            "cache_read_tokens": 1063225984,
+            "total_tokens": 1126847786,
+            "cost": 282.3609784,
+            "actual_cost": 282.3609784,
+            "account_cost": 282.3609784
         },
         {
             "model": "gpt-6.1-terra",
@@ -359,28 +359,28 @@
             "account_cost": 29.6421256
         },
         {
-            "model": "gpt-5.6-luna",
-            "requests": 802,
-            "input_tokens": 4044773,
-            "output_tokens": 352667,
+            "model": "gpt-5.6-sol",
+            "requests": 1245,
+            "input_tokens": 4004626,
+            "output_tokens": 460897,
             "cache_creation_tokens": 0,
-            "cache_read_tokens": 100389760,
-            "total_tokens": 104787200,
-            "cost": 3.2699502,
-            "actual_cost": 3.2699502,
-            "account_cost": 3.2699502
+            "cache_read_tokens": 49696256,
+            "total_tokens": 54161779,
+            "cost": 57.4120406,
+            "actual_cost": 57.4120406,
+            "account_cost": 57.4120406
         },
         {
-            "model": "gpt-5.6-sol",
-            "requests": 1255,
-            "input_tokens": 4077042,
-            "output_tokens": 470884,
+            "model": "gpt-5.6-luna",
+            "requests": 468,
+            "input_tokens": 2617558,
+            "output_tokens": 205430,
             "cache_creation_tokens": 0,
-            "cache_read_tokens": 50419584,
-            "total_tokens": 54967510,
-            "cost": 58.4353946,
-            "actual_cost": 58.4353946,
-            "account_cost": 58.4353946
+            "cache_read_tokens": 46408704,
+            "total_tokens": 49231692,
+            "cost": 1.69820168,
+            "actual_cost": 1.69820168,
+            "account_cost": 1.69820168
         },
         {
             "model": "gpt-6.2-sol",
@@ -419,18 +419,6 @@
             "account_cost": 1.02769502
         },
         {
-            "model": "gpt-6-sol",
-            "requests": 75,
-            "input_tokens": 343702,
-            "output_tokens": 17315,
-            "cache_creation_tokens": 0,
-            "cache_read_tokens": 12327936,
-            "total_tokens": 12688953,
-            "cost": 3.3261412,
-            "actual_cost": 3.3261412,
-            "account_cost": 3.3261412
-        },
-        {
             "model": "gpt-6-astra",
             "requests": 167,
             "input_tokens": 830495,
@@ -458,36 +446,36 @@
     "rate_limits": [
         {
             "limit": 150,
-            "remaining": 111.48444626,
+            "remaining": 111.18933626,
             "reset_at": "2026-12-12T00:00:00+08:00",
-            "used": 38.51555374,
+            "used": 38.81066374,
             "window": "7d",
             "window_start": "2026-12-05T00:00:00+08:00"
         }
     ],
     "status": "active",
     "usage": {
-        "average_duration_ms": 17280.38792481934,
+        "average_duration_ms": 17278.93044542422,
         "rpm": 0,
         "today": {
-            "actual_cost": 6.23654188,
+            "actual_cost": 0.29511,
             "cache_creation_tokens": 0,
-            "cache_read_tokens": 15797376,
-            "cost": 6.23654188,
-            "input_tokens": 1050631,
-            "output_tokens": 126430,
-            "requests": 194,
-            "total_tokens": 16974437
+            "cache_read_tokens": 240640,
+            "cost": 0.29511,
+            "input_tokens": 21662,
+            "output_tokens": 2216,
+            "requests": 8,
+            "total_tokens": 264518
         },
         "total": {
-            "actual_cost": 2804.58635887,
+            "actual_cost": 2804.88146887,
             "cache_creation_tokens": 0,
-            "cache_read_tokens": 7149385728,
-            "cost": 2804.58635887,
-            "input_tokens": 372107058,
-            "output_tokens": 35274352,
-            "requests": 59643,
-            "total_tokens": 7556767138
+            "cache_read_tokens": 7149626368,
+            "cost": 2804.88146887,
+            "input_tokens": 372128720,
+            "output_tokens": 35276568,
+            "requests": 59651,
+            "total_tokens": 7557031656
         },
         "tpm": 0
     }

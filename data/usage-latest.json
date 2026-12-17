@@ -336,15 +336,15 @@
     "model_stats": [
         {
             "model": "gpt-6.1-sol",
-            "requests": 8835,
-            "input_tokens": 60821608,
-            "output_tokens": 6824328,
+            "requests": 8819,
+            "input_tokens": 60743389,
+            "output_tokens": 6820121,
             "cache_creation_tokens": 0,
-            "cache_read_tokens": 1276514048,
-            "total_tokens": 1344159984,
-            "cost": 318.6079008,
-            "actual_cost": 318.6079008,
-            "account_cost": 318.6079008
+            "cache_read_tokens": 1275806848,
+            "total_tokens": 1343370358,
+            "cost": 318.3386728,
+            "actual_cost": 318.3386728,
+            "account_cost": 318.3386728
         },
         {
             "model": "gpt-6.3-astra",

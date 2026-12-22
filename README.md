@@ -1,6 +1,6 @@
 # REI API Usage
 
-Updated: `2026-12-22T02:04:13+08:00`
+Updated: `2026-12-22T08:30:38+08:00`
 
 [Latest JSON](./data/usage-latest.json) | [Usage history](./data/usage-history.jsonl)
 
@@ -73,7 +73,7 @@ Updated: `2026-12-22T02:04:13+08:00`
 
 | Field | Value |
 |---|---:|
-| average_duration_ms | 16,674.81348046 |
+| average_duration_ms | 16,694.25087178 |
 | rpm | 0 |
 | tpm | 0 |
 
@@ -94,11 +94,11 @@ Updated: `2026-12-22T02:04:13+08:00`
 
 | Field | Value |
 |---|---:|
-| actual_cost | 2,479.75263258 |
+| actual_cost | 2,469.57941506 |
 | cache_creation_tokens | 0 |
-| cache_read_tokens | 7,945,007,752 |
-| cost | 2,479.75263258 |
-| input_tokens | 407,308,879 |
-| output_tokens | 37,353,334 |
-| requests | 65,339 |
-| total_tokens | 8,389,669,965 |
+| cache_read_tokens | 7,918,972,936 |
+| cost | 2,469.57941506 |
+| input_tokens | 406,182,194 |
+| output_tokens | 37,270,979 |
+| requests | 65,097 |
+| total_tokens | 8,362,426,109 |

@@ -1,6 +1,6 @@
 # REI API Usage
 
-Updated: `2026-12-23T04:34:28+08:00`
+Updated: `2026-12-23T08:45:48+08:00`
 
 [Latest JSON](./data/usage-latest.json) | [Usage history](./data/usage-history.jsonl)
 
@@ -8,7 +8,7 @@ Updated: `2026-12-23T04:34:28+08:00`
 
 | limit | remaining | reset_at | used | window | window_start |
 |---|---|---|---|---|---|
-| 150 | 132.96127778 | 2026-12-27T00:00:00+08:00 | 17.03872222 | 7d | 2026-12-20T00:00:00+08:00 |
+| 150 | 132.78499458 | 2026-12-27T00:00:00+08:00 | 17.21500542 | 7d | 2026-12-20T00:00:00+08:00 |
 
 ## Overview
 
@@ -22,6 +22,7 @@ Updated: `2026-12-23T04:34:28+08:00`
 
 | date | requests | input_tokens | output_tokens | cache_read_tokens | cache_write_tokens | total_tokens | cost | actual_cost |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | 11 | 33,157 | 826 | 135,676 | 0 | 169,659 | 0.1762832 | 0.1762832 |
 | 2026-12-22 | 291 | 949,478 | 174,206 | 9,561,966 | 0 | 10,685,650 | 7.84405064 | 7.84405064 |
 | 2026-12-21 | 164 | 586,004 | 123,273 | 8,874,414 | 0 | 9,583,691 | 5.57446666 | 5.57446666 |
 | 2026-12-20 | 5,106 | 40,231,093 | 1,537,655 | 724,274,729 | 0 | 766,043,477 | 331.34648774 | 331.34648774 |
@@ -57,7 +58,7 @@ Updated: `2026-12-23T04:34:28+08:00`
 | model | requests | input_tokens | output_tokens | cache_creation_tokens | cache_read_tokens | total_tokens | cost | actual_cost | account_cost |
 |---|---|---|---|---|---|---|---|---|---|
 | gpt-6.1-sol | 9,768 | 63,842,304 | 6,954,183 | 0 | 1,357,554,491 | 1,428,350,978 | 343.1331291 | 343.1331291 | 343.1331291 |
-| gpt-6.3-astra | 5,784 | 45,514,611 | 2,611,700 | 0 | 913,109,337 | 961,235,648 | 442.30477069 | 442.30477069 | 442.30477069 |
+| gpt-6.3-astra | 5,795 | 45,547,768 | 2,612,526 | 0 | 913,245,013 | 961,405,307 | 442.48105389 | 442.48105389 | 442.48105389 |
 | codex-auto-review | 1,969 | 15,222,664 | 167,595 | 0 | 100,838,248 | 116,228,507 | 6.04679656 | 6.04679656 | 6.04679656 |
 | gpt-6.1-terra | 535 | 2,936,444 | 293,457 | 0 | 62,157,524 | 65,387,425 | 7.5116052 | 7.5116052 | 7.5116052 |
 | gpt-5.6-sol | 989 | 3,202,417 | 373,606 | 0 | 39,640,476 | 43,216,499 | 45.7543756 | 45.7543756 | 45.7543756 |
@@ -73,7 +74,7 @@ Updated: `2026-12-23T04:34:28+08:00`
 
 | Field | Value |
 |---|---:|
-| average_duration_ms | 16,710.57692898 |
+| average_duration_ms | 16,708.46037591 |
 | rpm | 0 |
 | tpm | 0 |
 
@@ -81,24 +82,24 @@ Updated: `2026-12-23T04:34:28+08:00`
 
 | Field | Value |
 |---|---:|
-| actual_cost | 0 |
+| actual_cost | 0.1762832 |
 | cache_creation_tokens | 0 |
-| cache_read_tokens | 0 |
-| cost | 0 |
-| input_tokens | 0 |
-| output_tokens | 0 |
-| requests | 0 |
-| total_tokens | 0 |
+| cache_read_tokens | 135,676 |
+| cost | 0.1762832 |
+| input_tokens | 33,157 |
+| output_tokens | 826 |
+| requests | 11 |
+| total_tokens | 169,659 |
 
 #### Total
 
 | Field | Value |
 |---|---:|
-| actual_cost | 2,460.1724415 |
+| actual_cost | 2,460.3487247 |
 | cache_creation_tokens | 0 |
-| cache_read_tokens | 7,915,940,598 |
-| cost | 2,460.1724415 |
-| input_tokens | 406,146,026 |
-| output_tokens | 37,362,421 |
-| requests | 65,164 |
-| total_tokens | 8,359,449,045 |
+| cache_read_tokens | 7,916,076,274 |
+| cost | 2,460.3487247 |
+| input_tokens | 406,179,183 |
+| output_tokens | 37,363,247 |
+| requests | 65,175 |
+| total_tokens | 8,359,618,704 |

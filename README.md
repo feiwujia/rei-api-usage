@@ -1,6 +1,6 @@
 # REI API Usage
 
-Updated: `2026-12-24T22:16:10+08:00`
+Updated: `2026-12-25T03:59:40+08:00`
 
 [Latest JSON](./data/usage-latest.json) | [Usage history](./data/usage-history.jsonl)
 
@@ -51,7 +51,6 @@ Updated: `2026-12-24T22:16:10+08:00`
 | 2026-11-28 | 1,916 | 17,949,994 | 1,623,592 | 275,700,864 | 0 | 295,274,450 | 79.72699696 | 79.72699696 |
 | 2026-11-27 | 39 | 133,825 | 14,591 | 1,607,168 | 0 | 1,755,584 | 1.910439 | 1.910439 |
 | 2026-11-26 | 30 | 107,347 | 12,648 | 1,220,864 | 0 | 1,340,859 | 1.526607 | 1.526607 |
-| 2026-11-25 | 598 | 2,192,706 | 359,163 | 80,654,208 | 0 | 83,206,077 | 18.3293613 | 18.3293613 |
 
 ### Model Stats
 
@@ -74,7 +73,7 @@ Updated: `2026-12-24T22:16:10+08:00`
 
 | Field | Value |
 |---|---:|
-| average_duration_ms | 16,686.23527519 |
+| average_duration_ms | 16,688.01634568 |
 | rpm | 0 |
 | tpm | 0 |
 
@@ -82,24 +81,24 @@ Updated: `2026-12-24T22:16:10+08:00`
 
 | Field | Value |
 |---|---:|
-| actual_cost | 2.66730696 |
+| actual_cost | 0 |
 | cache_creation_tokens | 0 |
-| cache_read_tokens | 4,946,843 |
-| cost | 2.66730696 |
-| input_tokens | 352,843 |
-| output_tokens | 37,457 |
-| requests | 175 |
-| total_tokens | 5,337,143 |
+| cache_read_tokens | 0 |
+| cost | 0 |
+| input_tokens | 0 |
+| output_tokens | 0 |
+| requests | 0 |
+| total_tokens | 0 |
 
 #### Total
 
 | Field | Value |
 |---|---:|
-| actual_cost | 2,445.83181142 |
+| actual_cost | 2,443.43582472 |
 | cache_creation_tokens | 0 |
-| cache_read_tokens | 7,909,352,343 |
-| cost | 2,445.83181142 |
-| input_tokens | 406,180,258 |
-| output_tokens | 37,372,441 |
-| requests | 65,264 |
-| total_tokens | 8,352,905,042 |
+| cache_read_tokens | 7,907,512,343 |
+| cost | 2,443.43582472 |
+| input_tokens | 405,936,446 |
+| output_tokens | 37,347,245 |
+| requests | 65,216 |
+| total_tokens | 8,350,796,034 |

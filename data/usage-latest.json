@@ -1,17 +1,6 @@
 {
     "daily_usage": [
         {
-            "date": "2026-11-25",
-            "requests": 598,
-            "input_tokens": 2192706,
-            "output_tokens": 359163,
-            "cache_read_tokens": 80654208,
-            "cache_write_tokens": 0,
-            "total_tokens": 83206077,
-            "cost": 18.3293613,
-            "actual_cost": 18.3293613
-        },
-        {
             "date": "2026-11-26",
             "requests": 30,
             "input_tokens": 107347,
@@ -491,27 +480,27 @@
     ],
     "status": "active",
     "usage": {
-        "average_duration_ms": 16686.23527519,
+        "average_duration_ms": 16688.01634568204,
         "rpm": 0,
         "today": {
-            "actual_cost": 2.66730696,
+            "actual_cost": 0,
             "cache_creation_tokens": 0,
-            "cache_read_tokens": 4946843,
-            "cost": 2.66730696,
-            "input_tokens": 352843,
-            "output_tokens": 37457,
-            "requests": 175,
-            "total_tokens": 5337143
+            "cache_read_tokens": 0,
+            "cost": 0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "requests": 0,
+            "total_tokens": 0
         },
         "total": {
-            "actual_cost": 2445.83181142,
+            "actual_cost": 2443.43582472,
             "cache_creation_tokens": 0,
-            "cache_read_tokens": 7909352343,
-            "cost": 2445.83181142,
-            "input_tokens": 406180258,
-            "output_tokens": 37372441,
-            "requests": 65264,
-            "total_tokens": 8352905042
+            "cache_read_tokens": 7907512343,
+            "cost": 2443.43582472,
+            "input_tokens": 405936446,
+            "output_tokens": 37347245,
+            "requests": 65216,
+            "total_tokens": 8350796034
         },
         "tpm": 0
     }

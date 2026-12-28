@@ -348,15 +348,15 @@
         },
         {
             "model": "gpt-6.1-sol",
-            "requests": 8748,
-            "input_tokens": 56858642,
-            "output_tokens": 6230399,
+            "requests": 8371,
+            "input_tokens": 52588132,
+            "output_tokens": 5875057,
             "cache_creation_tokens": 0,
-            "cache_read_tokens": 1217113659,
-            "total_tokens": 1280202700,
-            "cost": 307.8838819,
-            "actual_cost": 307.8838819,
-            "account_cost": 307.8838819
+            "cache_read_tokens": 1168802107,
+            "total_tokens": 1227265296,
+            "cost": 290.9582867,
+            "actual_cost": 290.9582867,
+            "account_cost": 290.9582867
         },
         {
             "model": "codex-auto-review",

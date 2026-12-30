@@ -480,7 +480,7 @@
     ],
     "status": "active",
     "usage": {
-        "average_duration_ms": 16289.4587701063,
+        "average_duration_ms": 16271.274376719013,
         "rpm": 0,
         "today": {
             "actual_cost": 0,
@@ -493,14 +493,14 @@
             "total_tokens": 0
         },
         "total": {
-            "actual_cost": 2582.91231036,
+            "actual_cost": 2576.5704143,
             "cache_creation_tokens": 0,
-            "cache_read_tokens": 8544113186,
-            "cost": 2582.91231036,
-            "input_tokens": 445335716,
-            "output_tokens": 37828525,
-            "requests": 67827,
-            "total_tokens": 9027277427
+            "cache_read_tokens": 8530234018,
+            "cost": 2576.5704143,
+            "input_tokens": 444255704,
+            "output_tokens": 37712140,
+            "requests": 67626,
+            "total_tokens": 9012201862
         },
         "tpm": 0
     }
